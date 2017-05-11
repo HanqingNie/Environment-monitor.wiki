@@ -17,6 +17,8 @@ Note: this function must take no parameters and return nothing.
                                               mode
 mode is the condition to decide when the interrupt occurs. There have 5 mode in total: RISING, FALLING, HIGH, LOW, CHANGE. You can choose most applicable one to use.
 
+More information: [https://www.arduino.cc/en/Reference/attachInterrupt](https://www.arduino.cc/en/Reference/attachInterrupt)
+
 
 ***
 
