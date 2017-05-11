@@ -7,3 +7,6 @@ The picture above is the completed environment monitor. It can keep measuring th
 when comfortable value is set, the system will keep monitoring temperature and light. Once the measured value is too high or too low from comfortable value (the max difference is 5 degree for temperature, 100 for light), the system will give warning by ringing a piezo.
 
 For the display, there have two ways to show the current status. One is the LCD screen. The LCD screen will keep refreshing and displaying the newest data from the sensors. The other way is a full color LED light. This light is designed for temperature part. Its color can change smoothly. If the current temperature is closer to the high edge, the full color LED will be more like red and if the current temperature is closer to low edge, the full color LED will be more like blue.
+
+# Why we need it?
+When people focus on something, they are easy to ignore the environment change around. If the environment changed, people have to make some measures to keep their body stable. If someone feel too cold/hot or bright/dark, even he/she make some change immediately, he/she is hurt already. So, we need someone to give some warning when we need it. The environment monitor is the "someone", it can avoid user from those unnecessary hurt.
