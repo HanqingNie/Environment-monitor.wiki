@@ -14,7 +14,7 @@ Note: For Arduino UNO R3, the only 2 pins can be used for interrupt are 2 and 3.
 ISR is the function you want to call when interrupt occurs. 
 Note: this function must take no parameters and return nothing.
 
-              mode
+                                              mode
 mode is the condition to decide when the interrupt occurs. There have 5 mode in total: RISING, FALLING, HIGH, LOW, CHANGE. You can choose most applicable one to use.
 
 
