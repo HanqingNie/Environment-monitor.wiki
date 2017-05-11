@@ -5,3 +5,18 @@ This temperature sensor is wired in the same way as other sensors. It is not a r
        Temp in °C = [(Vout in mV) - 500] / 10
 
 More information: [https://learn.adafruit.com/tmp36-temperature-sensor/overview](https://learn.adafruit.com/tmp36-temperature-sensor/overview)
+
+
+***
+
+
+## Photocell
+Photocells are sensors that allow you to detect light. They are  basically a resistor that changes its restorative value (in ohms Ω) depending on how much light is shining onto the squiggly face. The more light it get, the lower restorative value it has.
+
+More information:[https://learn.adafruit.com/photocells/overview](https://learn.adafruit.com/photocells/overview)
+
+
+***
+
+
+## JoyStick
