@@ -1,9 +1,62 @@
-Full color LED
+## Full color LED
 ![](https://github.com/HanqingNie/Environment-monitor/blob/master/Full%20color%20LED.jpg)
+
 
 ***
 
 
-Temperature sensor: TMP GZ36
+## Temperature sensor: TMP GZ36
 ![](https://github.com/HanqingNie/Environment-monitor/blob/master/Tmp%20GZ36%20temperature%20sensor.jpg?raw=true)
+
+
+***
+
+
+## Photocell
+![](https://github.com/HanqingNie/Environment-monitor/blob/master/photocell.jpg?raw=true)
+
+
+***
+
+
+##JoyStick
+![](https://github.com/HanqingNie/Environment-monitor/blob/master/joystick.jpg?raw=true)
+
+
+***
+ 
+
+## LCD screen
+![](https://github.com/HanqingNie/Environment-monitor/blob/master/lcd.jpg?raw=true)
+
+
+***
+
+
+## 10K pot
+![](https://github.com/HanqingNie/Environment-monitor/blob/master/pot.jpg?raw=true)
+
+
+***
+
+
+## Piezo
+![](https://github.com/HanqingNie/Environment-monitor/blob/master/piezo.jpg?raw=true)
+
+
+***
+
+
+## button
+![](https://github.com/HanqingNie/Environment-monitor/blob/master/push%20button.jpg?raw=true)
+
+
+***
+
+
+## 220 ohms Resistor
+![](https://github.com/HanqingNie/Environment-monitor/blob/master/Resistor.jpg?raw=true)
+
+
+***
 
