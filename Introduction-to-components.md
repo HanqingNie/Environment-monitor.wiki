@@ -20,3 +20,4 @@ More information:[https://learn.adafruit.com/photocells/overview](https://learn.
 
 
 ## JoyStick
+JoyStick i used in this project has 5 pins: 5V, ground and 3 analog input pins. For the output pins, they are horizontal pin, vertical pin and switch pin. The output horizontal pin refer to horizontal axis, if the joystick move to the end of left, the output of horizontal pin is 0. If the joystick move to the end of right, the output of horizontal pin is 1023. For vertical pin, its output is 0 at top and 1023 at bottom. For the switch pin, if it is unpressed, its output value is close to 1023. When it is pressed, its output value is close to 0.
