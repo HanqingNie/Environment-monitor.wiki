@@ -26,7 +26,7 @@
 ***
 
 
-##JoyStick
+## JoyStick
 ![](https://github.com/HanqingNie/Environment-monitor/blob/master/joystick.jpg?raw=true)
 
 
@@ -54,7 +54,7 @@
 ***
 
 
-## button
+## Button
 ![](https://github.com/HanqingNie/Environment-monitor/blob/master/push%20button.jpg?raw=true)
 
 
