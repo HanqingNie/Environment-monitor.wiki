@@ -1,6 +1,5 @@
 ****# What is environment monitor?
 
-![](https://github.com/HanqingNie/Environment-monitor/blob/master/Environment%20monitor.jpg?raw=true)
 
 The picture above is the completed environment monitor. It can keep measuring the temperature and light around you. At the beginning, it has a comfortable value for temperature and light, which is best for your situation.The comfortable value can be changed in two ways. One is using a reset button to read the current temperature and light and save them as comfortable value. The other way is adjust by hand. With another button, you can enter set up mode. In this mode, you can move the joystick to adjust the comfortable value.
 
