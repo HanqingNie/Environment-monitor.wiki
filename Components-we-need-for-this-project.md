@@ -67,3 +67,13 @@
 
 ***
 
+
+## Wires
+![](http://exploringarduino.com/wp-content/uploads/2013/05/45040-dscn0624-400x300.jpg)
+
+
+***
+
+
+## Breadboard
+![](http://image.dhgate.com/0x0/f2/albu/g1/M01/F0/25/rBVaGFXQoLmAFna_AADV5CYEzLY588.jpg)
