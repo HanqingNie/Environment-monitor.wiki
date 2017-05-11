@@ -29,3 +29,5 @@ JoyStick i used in this project has 5 pins: 5V, ground and 3 analog input pins. 
 
 ## Full color LED
 Full color LED has 4 pins. The longest pin is connected to ground and the other three are digital input pins. The range of input is from 0 to 255. Those three pins refer to red, green, blue, respectively. With different input combination, the LED can display any color.
+
+More information: [https://learn.adafruit.com/adafruit-arduino-lesson-3-rgb-leds/overview](https://learn.adafruit.com/adafruit-arduino-lesson-3-rgb-leds/overview)
