@@ -13,7 +13,7 @@
 
 
 ## Temperature sensor: TMP 36GZ
-![](https://github.com/HanqingNie/Environment-monitor/blob/master/Tmp%20GZ36%20temperature%20sensor.jpg?raw=true)
+![](https://github.com/HanqingNie/Environment-monitor/blob/master/Tmp%2036GZ%20temperature%20sensor.jpg?raw=true)
 
 
 ***
