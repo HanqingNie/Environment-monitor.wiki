@@ -4,17 +4,17 @@
 
 attachInterrupt(digitalPinToInterrupt(),ISR,mode) is a function to interrupt the current task immediately and run specified function.
 
-### digitalPinToInterrupt()
+              digitalPinToInterrupt()
 
 This part is set up which pin you want to use for interrupt. 
 Note: For Arduino UNO R3, the only 2 pins can be used for interrupt are 2 and 3. **Other pins don't work!**
 
-### ISR
+              ISR
 
 ISR is the function you want to call when interrupt occurs. 
 Note: this function must take no parameters and return nothing.
 
-### mode
+              mode
 mode is the condition to decide when the interrupt occurs. There have 5 mode in total: RISING, FALLING, HIGH, LOW, CHANGE. You can choose most applicable one to use.
 
 
